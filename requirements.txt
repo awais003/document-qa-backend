@@ -1,0 +1,18 @@
+# Project requirements
+pinecone
+langchain-groq
+langchain
+langchain-community
+langgraph
+pypdf
+python-docx
+python-dotenv
+tiktoken
+fastapi
+uvicorn
+pytest
+langchain-huggingface
+sentence-transformers
+python-multipart
+flashrank
+groq

@@ -1,0 +1,41 @@
+# --- Python / Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Django Specific ---
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+/static/
+
+# --- AI / RAG Specific ---
+# Secret keys for Pinecone, Groq, Gemini, etc.
+.env.local
+.env.dev
+.env.prod
+secrets.json
+
+# If you store any local vector index files or temporary PDFs
+*.pdf
+*.csv
+/temp_docs/
+/vector_index/
+
+# --- OS / Editor ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# --- Docker ---
+# Ignore the data stored inside docker volumes if they are mapped locally
+docker_data/
